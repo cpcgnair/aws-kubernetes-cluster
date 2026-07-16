@@ -1,0 +1,34 @@
+minio:
+  enabled: true
+  persistence:
+    storageClass: uda-gp3
+    size: 20Gi
+nginx:
+  replicas: 1
+distributor:
+  replicas: 1
+ingester:
+  replicas: 1
+  zoneAwareReplication:
+    enabled: false
+querier:
+  replicas: 1
+query_frontend:
+  replicas: 1
+query_scheduler:
+  replicas: 1
+store_gateway:
+  replicas: 1
+  zoneAwareReplication:
+    enabled: false
+compactor:
+  replicas: 1
+ruler:
+  replicas: 1
+alertmanager:
+  replicas: 1
+rollout_operator:
+  enabled: false
+metaMonitoring:
+  serviceMonitor:
+    enabled: true

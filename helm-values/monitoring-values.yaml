@@ -1,0 +1,16 @@
+grafana:
+  persistence:
+    enabled: true
+    storageClassName: uda-gp3
+    size: 10Gi
+prometheus:
+  prometheusSpec:
+    storageSpec:
+      volumeClaimTemplate:
+        spec:
+          storageClassName: uda-gp3
+          accessModes:
+            - ReadWriteOnce
+          resources:
+            requests:
+              storage: 20Gi

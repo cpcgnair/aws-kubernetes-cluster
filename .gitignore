@@ -1,0 +1,9 @@
+uda-env.sh
+node-addresses.env
+*.pem
+uda-key
+uda-key.pub
+.kube/
+.DS_Store
+*.log
+rendered/
